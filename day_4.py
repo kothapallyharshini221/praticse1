@@ -1,11 +1,24 @@
 def str_is_palindrome(str):
-    n=len(str)
-    i=0
-    j=len(str)-1
-    while i<j:
-        if str[i]!=str[j]:
+    n = len(str)
+    i = 0
+    j = n - 1
+    while i < j:
+        if str[i] != str[j]:
             return False
-    i=i+1
-    j=j-1
+        i = i + 1
+        j = j - 1
     return True
 print(str_is_palindrome("madam"))
+
+# def gen_sub_string(str):
+#     n=len(str)
+#     i=0
+#     while i<n:
+#         substring=""
+#         j=i
+#         while j<n:
+#             substring=substring+str[j]
+#             print(substring)
+#             j=j+1
+#         i=i+1
+# print(gen_sub_string("cat"))
