@@ -67,8 +67,18 @@ def movezeros_by_swapping(arr):
     return arr
 print(movezeros_by_swapping([3, 0, 0, 1, 9, 6, 0, 7]))
 
-
-
+def binary_search(target):
+    low=100
+    high=16000
+    while low<high:
+        mid=(low+high)//2
+        if mid<target:
+            low=mid+1
+        elif mid>target:
+            high=mid-1
+        else:
+            return -1
+print(binary_search(1500))
 
 
 
